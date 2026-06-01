@@ -1,0 +1,6 @@
+{
+  "name": "global-travel-risk-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/app.js"
+}
